@@ -1,0 +1,1 @@
+curl -X POST "http://localhost:8000/process" -H "Content-Type: application/json" -d '{"youtube_url": "https://www.youtube.com/watch?v=VIDEO"}'
